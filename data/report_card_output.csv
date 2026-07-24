@@ -1,0 +1,11 @@
+student_id,name,branch,average,grade,attendance,at_risk
+101,Aarav Sharma,CSE,85.0,A,92.0,False
+102,Isha Verma,ECE,65.0,B,78.0,False
+103,Rohan Mehta,CSE,52.3,C,64.0,False
+104,Priya Nair,IT,92.3,A+,97.0,False
+105,Kabir Singh,CSE,42.7,C,55.0,True
+106,Sneha Reddy,ECE,69.7,B,88.0,False
+107,Aditya Rao,IT,81.0,A,90.0,False
+108,Meera Joshi,CSE,58.0,C,70.0,False
+109,Vivaan Gupta,ECE,34.7,F,48.0,True
+110,Ananya Iyer,IT,92.0,A+,95.0,False
